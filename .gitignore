@@ -1,0 +1,19 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Байт-код Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Системные файлы и IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
