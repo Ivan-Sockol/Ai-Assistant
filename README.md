@@ -56,3 +56,10 @@ git clone https://github.com/Ivan-Sockol/Ai-Assistant.git
 cd Ai-Assistant
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+
+Создай .env:
+API_KEY=your_key_here
+BASE_URL=https://...   # OpenAI-compatible endpoint
+
+Запуск:
+uvicorn main:app --reload
