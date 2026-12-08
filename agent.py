@@ -1,14 +1,18 @@
 from openai import AsyncClient
 from openai.types.chat import ChatCompletionToolUnionParam, ChatCompletionMessageParam
 import json
+import os
+from dotenv import load_dotenv
 
 from tools import (calculate, remember_fact, recall_facts, search_internet, 
                    create_task, get_all_tasks, mark_task_done)
 from rag import search_knowledge_base
 
+load_dotenv()
+
 client = AsyncClient(
-    api_key="",
-    base_url=""
+    api_key=os.getenv("API_KEY"),
+    base_url=os.getenv("BASE_URL")
 )
 
 tools :list[ChatCompletionToolUnionParam] = [

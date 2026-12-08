@@ -3,6 +3,10 @@ venv/
 .venv/
 env/
 
+.env
+.env.*
+!.env.example
+
 # Байт-код Python
 __pycache__/
 *.pyc
