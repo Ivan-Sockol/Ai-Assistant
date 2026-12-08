@@ -8,7 +8,7 @@ embedding_model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
 chroma_client = chromadb.Client()
 collection = chroma_client.create_collection(
     name="pdf_knowledge",
-    metadata={"hncw": "cosine"}
+    metadata={"hncw:space": "cosine"}
 )
 
 def load_pdf_to_db(file_path: str):

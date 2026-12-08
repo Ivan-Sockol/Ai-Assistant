@@ -25,7 +25,7 @@ tools :list[ChatCompletionToolUnionParam] = [
                         "description": "Например: '2 + 2 * 2'"
                     }
                 },
-                "reqired": ["expression"]
+                "required": ["expression"]
             }
         }
     },
@@ -42,7 +42,7 @@ tools :list[ChatCompletionToolUnionParam] = [
                         "description": "Например: Имя, возраст..."
                     }
                 },
-                "reqired": ["fact"]
+                "required": ["fact"]
             }
         }
     },
@@ -87,7 +87,7 @@ tools :list[ChatCompletionToolUnionParam] = [
                         "description": "Поисковый запрос (например, 'как создать список')"
                     }
                 },
-                "reqired": ["query"]
+                "required": ["query"]
             }
         }
     },
@@ -114,14 +114,7 @@ tools :list[ChatCompletionToolUnionParam] = [
             "description": "Показывает список всех текущих задач.",
             "parameters": {
                 "type": "object",
-                "properties": {
-                    "task_id": {
-                        "type": "integer",
-                        "description": ""
-                    }
-                },
-                "required": ["task_id"]
-
+                "properties": {}
             }
         }
     },
